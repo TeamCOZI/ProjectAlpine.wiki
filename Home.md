@@ -7,7 +7,6 @@ Unreal engine is JOAT
 <sup>[1](#footnote_1)</sup>
 
 <!-- 글 뒷 부분에 -->
-<a name="footnote_1">1</a>: 주석에 관한 설명을 이곳에...
 
 ㅇ
 ㅇ
@@ -52,3 +51,4 @@ Unreal engine is JOAT
 ㅇ
 ㅇ
 ㅇㅇ
+<a name="footnote_1">1</a>: 주석에 관한 설명을 이곳에...
